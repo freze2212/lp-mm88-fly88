@@ -7,11 +7,6 @@
   "mm8kjc.com": {
     "main_url": "https://dmrfw.mm88r.com/register.html"
   },
-  "mm88hh.net": {
-    "main_url": "https://mm88e9e36qc.mm88cc.com/register.html",
-    "messenger_url": "https://mm88e9e36qc.mm88cc.com/register.html",
-    "telegram_url": "https://mm88e9e36qc.mm88cc.com/register.html"
-  },
   "mm884.vip": {
     "main_url": "https://mm88f6f26qc.mm4111.com/register.html",
     "messenger_url": "https://mm88f6f26qc.mm4111.com/register.html",
@@ -73,11 +68,6 @@
     "messenger_url": "https://uvcdn.mm4111.com/register.html",
     "telegram_url": "https://uvcdn.mm4111.com/register.html"
   },
-  "www.mm88hh.net": {
-    "main_url": "https://mm88e9e36qc.mm88cc.com/register.html",
-    "messenger_url": "https://mm88e9e36qc.mm88cc.com/register.html",
-    "telegram_url": "https://mm88e9e36qc.mm88cc.com/register.html"
-  },
   "mm886ok.vip": {
     "main_url": "https://ynjmk.mm4555.com/register.html",
     "messenger_url": "https://ynjmk.mm4555.com/register.html",
@@ -127,5 +117,15 @@
     "main_url": "https://mm88e9e10qc.mm88cc.com/register.html",
     "messenger_url": "https://mm88e9e10qc.mm88cc.com/register.html\\",
     "telegram_url": "https://mm88e9e10qc.mm88cc.com/register.html\\"
+  },
+  "mm88hh.net": {
+    "main_url": "https://www.mm88cc.com/register?affiliateCode=mm88e9e36qc",
+    "messenger_url": "https://www.mm88cc.com/register?affiliateCode=mm88e9e36qc",
+    "telegram_url": "https://www.mm88cc.com/register?affiliateCode=mm88e9e36qc"
+  },
+  "www.mm88hh.net": {
+    "main_url": "https://www.mm88cc.com/register?affiliateCode=mm88e9e36qc",
+    "messenger_url": "https://www.mm88cc.com/register?affiliateCode=mm88e9e36qc",
+    "telegram_url": "https://www.mm88cc.com/register?affiliateCode=mm88e9e36qc"
   }
 }
